@@ -18,7 +18,7 @@ Anki must be running for `anki-cli` to work.
 
 ```bash
 # Clone the repo
-git clone https://github.com/<your-username>/anki-cli.git
+git clone https://github.com/davidferreiraa/anki-cli.git
 cd anki-cli
 
 # Install (editable mode for development)
